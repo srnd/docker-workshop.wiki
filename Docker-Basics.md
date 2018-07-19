@@ -119,11 +119,3 @@ volumes:
 ```
 
 This is actually the the `docker-compose.yml` file for [my Telegram bot that compiles code](https://t.me/CompileBot), and it's relatively complex. Here we see 3 services defined: `bot`, `web`, and `db`. Each service has a bunch of parameters that, without Docker Compose, I'd have to type manually every time or put in a script (which wouldn't be pretty). Instead, you just define all the parameters you want for each container in a single file and Docker Compose maintains those.
-
-# Further Reading
-
-If you'd like to learn more about Docker (I recommend you do!), you can follow these wonderful guides to gain a better understanding:
-
-- [Official Docker getting started guide](https://docs.docker.com/get-started/)
-- [Play with Docker](https://training.play-with-docker.com/)
-- [Docker Labs](https://github.com/docker/labs)
