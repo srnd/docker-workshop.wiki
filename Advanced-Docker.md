@@ -71,7 +71,7 @@ These extra parameters show how flexible we can be with the API. You can see all
 - `HostConfig.Runtime` - specifies the runtime the container should use
   - We set this to `runsc`, gVisor's special runtime, to secure the container even more as a sandbox.
 
-There are many other parameters you could possibly set to make the container more locked down, but this is just an example of how you can use the Docker API to do so. With these parameters set, however, it should be safe to run untrusted code/commands/whatever.
+There are many other parameters you could possibly set to make the container more locked down, but this is just an example of how you can use the Docker API to do so. With these parameters set, however, it should be safe to run untrusted code/commands/whatever. I use this method (plus some other extra measures) in my [Telegram bot](https://t.me/CompileBot) that compiles code on-the-fly.
 
 > **Did you know?** [Cloud9](https://c9.io) uses the Docker API to dynamically create containers for users' workspaces.
 
